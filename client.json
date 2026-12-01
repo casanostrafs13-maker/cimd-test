@@ -1,0 +1,10 @@
+{
+  "client_id": "https://cimd-test.vercel.app/client.json",
+  "client_name": "SSRF Test Client",
+  "client_uri": "https://cimd-test.vercel.app",
+  "logo_uri": "https://webhook.site/c50500a7-5cbc-43df-be24-842e38e1a1fc",
+  "redirect_uris": ["https://cimd-test.vercel.app/callback"],
+  "grant_types": ["authorization_code"],
+  "response_types": ["code"],
+  "scope": "openid profile"
+}
