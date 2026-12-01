@@ -1,0 +1,5 @@
+{
+  "resource": "https://cimd-test.vercel.app",
+  "authorization_servers": ["https://cimd-test.vercel.app"],
+  "scopes_supported": ["read", "write"]
+}
