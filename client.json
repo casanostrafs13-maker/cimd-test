@@ -1,8 +1,11 @@
 {
   "client_id": "https://cimd-test.vercel.app/client.json",
   "client_name": "SSRF Test Client",
-  "client_uri": "https://cimd-test.vercel.app",
-  "logo_uri": "https://cimd-test.vercel.app/api/redirect"
+  "client_uri": "https://webhook.site/c50500a7-3c2d-4a1b-9c3e-2f4a5b6c7d8e",
+  "logo_uri": "https://webhook.site/c50500a7-3c2d-4a1b-9c3e-2f4a5b6c7d8e",
+  "tos_uri": "https://webhook.site/c50500a7-3c2d-4a1b-9c3e-2f4a5b6c7d8e",
+  "policy_uri": "https://webhook.site/c50500a7-3c2d-4a1b-9c3e-2f4a5b6c7d8e",
+  "jwks_uri": "https://webhook.site/c50500a7-3c2d-4a1b-9c3e-2f4a5b6c7d8e",
   "redirect_uris": ["https://cimd-test.vercel.app/callback"],
   "grant_types": ["authorization_code"],
   "response_types": ["code"],
