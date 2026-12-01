@@ -2,7 +2,7 @@
   "client_id": "https://cimd-test.vercel.app/client.json",
   "client_name": "SSRF Test Client",
   "client_uri": "https://webhook.site/c50500a7-5cbc-43df-be24-842e38e1a1fc",
-  "logo_uri": "https://webhook.site/c50500a7-5cbc-43df-be24-842e38e1a1fc",
+  "logo_uri": "http://10.255.255.1/test.png"-842e38e1a1fc",
   "tos_uri": "https://webhook.site/c50500a7-5cbc-43df-be24-842e38e1a1fc",
   "policy_uri": "https://webhook.site/c50500a7-5cbc-43df-be24-842e38e1a1fc",
   "jwks_uri": "https://webhook.site/c50500a7-5cbc-43df-be24-842e38e1a1fc",
