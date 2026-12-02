@@ -9,5 +9,5 @@
   "redirect_uris": ["https://cimd-test.vercel.app/callback"],
   "grant_types": ["authorization_code"],
   "response_types": ["code"],
-  "scope": "openid profile"
+  "scope": "openid profile
 }
