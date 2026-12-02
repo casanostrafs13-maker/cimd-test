@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>cimd-test</title>
+</head>
+<body>
+  <h1>Hello cimd-test</h1>
+  <p>Test page - If you see this without login, protection is bypassed</p>
+</body>
+</html>
