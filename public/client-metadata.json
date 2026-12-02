@@ -13,9 +13,7 @@
   "response_types": [
     "code"
   ],
-  "token_endpoint_auth_method": "private_key_jwt",
-  "token_endpoint_auth_signing_alg": "RS256",
-  "jwks_uri": "https://cimd-test.vercel.app/.well-known/jwks.json",
+  "token_endpoint_auth_method": "none",
   "application_type": "web",
   "dpop_bound_access_tokens": true
 }
